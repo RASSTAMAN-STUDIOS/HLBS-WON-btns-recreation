@@ -1,0 +1,19 @@
+BTNS_MAIN BS
+
+Image Resolution
+156x5538
+
+Text Layer
+Padding (from top left corner):
+4 px down
+5 px right
+
+Default Tracking: -50
+HEX Color: 4a54c4
+
+Font: Courier New
+Font Style: Bold
+
+Gaussian Blur Radius: 1px
+Outline Size: 3px
+Outline Color: 4a54c4
